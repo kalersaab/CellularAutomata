@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Cellular Automata</string>
+
+    <!-- Controls -->
+    <string name="play">▶ Play</string>
+    <string name="pause">⏸ Pause</string>
+    <string name="step">Step</string>
+    <string name="random">Random</string>
+    <string name="clear">Clear</string>
+    <string name="speed">Speed</string>
+
+    <!-- Stats -->
+    <string name="generation_zero">Generation: 0</string>
+    <string name="generation_fmt">Generation: %d</string>
+</resources>
